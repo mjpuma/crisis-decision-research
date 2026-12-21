@@ -1259,5 +1259,57 @@ const records=[
   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12301522/",
   "doi": "",
   "description": "Guide label"
+ },
+ {
+  "id": "C101",
+  "topic": "Nuclear evacuation",
+  "type": "Research",
+  "title": "Reconstruction of residents’ thyroid equivalent doses from internal radionuclides after the Fukushima Daiichi nuclear power station accident",
+  "year": "2020",
+  "authors": "Ohba, Ishikawa, Nagai, Tokonami, Hasegawa, Suzuki",
+  "venue": "Scientific Reports",
+  "subject": "Six-hour locations in supplementary dataset 1 and dose-based clustering",
+  "url": "https://www.nature.com/articles/s41598-020-60453-0",
+  "doi": "10.1038/s41598-020-60453-0",
+  "description": "Publication title"
+ },
+ {
+  "id": "C102",
+  "topic": "Nuclear evacuation",
+  "type": "Report",
+  "title": "Japan Fire and Disaster Management Agency • situation report 76",
+  "year": "",
+  "authors": "",
+  "venue": "",
+  "subject": "National chronology for Fukushima Daiichi and Daini",
+  "url": "https://www.fdma.go.jp/disaster/higashinihon/assets/genshiryoku76.pdf#page=8",
+  "doi": "",
+  "description": "Guide label"
+ },
+ {
+  "id": "C103",
+  "topic": "Nuclear evacuation",
+  "type": "Other",
+  "title": "Fukushima Daini • plant location",
+  "year": "",
+  "authors": "",
+  "venue": "",
+  "subject": "Fukushima Daini reference coordinates",
+  "url": "https://www.gem.wiki/Fukushima_Daini_nuclear_power_plant",
+  "doi": "",
+  "description": "Guide label"
+ },
+ {
+  "id": "C104",
+  "topic": "Nuclear evacuation",
+  "type": "Research",
+  "title": "Fukushima Daiichi • location and marine radiocaesium study",
+  "year": "",
+  "authors": "",
+  "venue": "",
+  "subject": "Fukushima Daiichi reference coordinates",
+  "url": "https://link.springer.com/article/10.1007/s10967-018-6249-7",
+  "doi": "",
+  "description": "Guide label"
  }
 ];
