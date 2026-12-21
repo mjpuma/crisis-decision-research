@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Crisis decisions | Research library</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f8f7f1;color:#142e32;font:16px/1.5 system-ui,sans-serif}main,header>div{max-width:1120px;margin:auto;padding:28px 5%}header{background:#10383b;color:#fffdf4;border-top:6px solid #dca76c}header>div{padding-block:38px}small,summary,.meta,nav,a,button{font-size:.86rem}small{letter-spacing:.16em;text-transform:uppercase;font-weight:bold;color:#e5bd8a}h1{font:normal clamp(2.6rem,7vw,4.6rem)/1.08 Georgia,serif;letter-spacing:-.045em;margin:22px 0 14px}header p{max-width:660px;color:#d1e2dd;margin:0}nav,section,.row{display:flex;flex-wrap:wrap;align-items:center;gap:10px}nav,.row{justify-content:space-between}nav a{color:white}a{color:#006462;text-underline-offset:4px}button,select,input{font:inherit;border:1px solid #acbdb5;border-radius:6px;color:inherit;background:#fff;padding:10px 13px;min-width:0;max-width:100%}button,summary,select{cursor:pointer}button{font-size:.88rem}button:hover,button[aria-pressed=true]{background:#16504f;color:white}section{margin:12px 0}input{flex:1;min-width:min(280px,100%)}.row{margin:24px 0 6px}.meta,details{color:#456462}details{max-width:790px;margin:15px 0 24px}article{padding:21px 0;border-top:1px solid #c9d4ce;display:grid;grid-template-columns:155px 1fr;gap:22px}strong{font-size:.82rem;color:#925022}h2{font:normal 1.42rem/1.22 Georgia,serif;margin:0}h2 a{font:inherit;text-decoration:none;color:#14393b}h2 a:hover{text-decoration:underline}article p{margin:6px 0}article div{min-width:0;overflow-wrap:anywhere}.meta{margin:6px 0}#clear{border:0;background:transparent;color:#006462;text-decoration:underline}#empty{padding:25px 0} @media(max-width:650px){article{grid-template-columns:1fr;gap:6px}article aside *{display:inline;margin-right:8px}select{flex:1;font-size:.9rem}button{font-size:.8rem;padding:8px}nav small{font-size:.71rem}}
+</style>
+<header><div><nav><small>Research library</small><a download href="catalog.csv">Download all records ↓</a></nav>
+<h1>Decisions in a crisis</h1><p>Explore research on how people choose to move or stay, how they respond to warnings and what happened during nuclear evacuations.</p></div></header>
+<main><section id="topics" aria-label="Topics"></section>
+<section><input type="search" id="q" aria-label="Search library" placeholder="Search by subject, author, place or DOI"><select aria-label="Source type" id="kind"><option value="">All source types</option></select><select aria-label="Sort by" id="sort"><option>Reading order</option><option>Newest first</option><option>Title A–Z</option></select></section>
+<details><summary>Scope and citation notes</summary><p>This curated bibliography combines two narrative reviews of human mobility and cognition, and nuclear evacuation. It includes adjacent hazards, official records and data. Some studies draw on the same respondents. Counts refer to sources, not independent studies.</p><p>Guide labels describe sources for discovery. Follow the original links for formal citations. Bibliographic fields are incomplete. Years can reflect online publication. Some records were assessed from abstracts or indexed excerpts. Full texts and underlying data may require access.</p></details>
+<div class="row"><b aria-live="polite" id="count"></b><button id="clear">Clear filters</button></div>
+<div id="list"></div><noscript>Use the CSV download to browse without JavaScript.</noscript></main>
+<script src="data.js"></script><script>
+const el=id=>document.getElementById(id), make=(tag,content,cls='')=>{const n=document.createElement(tag);n.textContent=content;n.className=cls;return n};
+let topic='';
+const topics=['',...new Set(records.map(r=>r.topic))];
+for(const t of topics){
+ const btn=make('button',(t||'All')+' · '+records.filter(r=>!t||r.topic===t).length);
+ btn.onclick=()=>{topic=t;render()};el('topics').append(btn)
+}
+for(const k of [...new Set(records.map(r=>r.type))].sort())el('kind').add(new Option(k,k));
+function render(){
+ [...el('topics').children].forEach((b,i)=>b.setAttribute('aria-pressed',topics[i]===topic));
+ const words=el('q').value.trim().toLowerCase().split(/\s+/);
+ let rows=records.filter(r=>(!topic||r.topic===topic)&&(!el('kind').value||r.type===el('kind').value)&&words.every(w=>Object.values(r).join(' ').toLowerCase().includes(w)));
+ if(el('sort').selectedIndex===1)rows.sort((a,b)=>Number(b.year)-Number(a.year));
+ if(el('sort').selectedIndex===2)rows.sort((a,b)=>a.title.localeCompare(b.title));
+ el('count').textContent=rows.length+' of '+records.length+' sources';el('list').replaceChildren();
+ if(!rows.length)el('list').append(make('p','No matches. Try a shorter term or clear the filters.'));
+ for(const r of rows){
+ const card=make('article',''),aside=make('aside',''),info=make('div',''),heading=make('h2',''),link=make('a',r.title+' ↗');
+ link.href=r.url;link.target='_blank';link.rel='noopener noreferrer';heading.append(link);card.id=r.id;
+ aside.append(make('strong',[r.type,r.year].filter(Boolean).join(' · ')),make('div',r.topic,'meta'));
+ info.append(heading,make('p',r.subject),make('div',[r.id,r.authors,r.venue,r.doi,r.description==='Guide label'?'Guide label':''].filter(Boolean).join(' · '),'meta'));
+ card.append(aside,info);el('list').append(card)
+ }}
+for(const id of ['q','kind','sort'])el(id).oninput=render;
+el('clear').onclick=()=>{topic=el('q').value=el('kind').value='';el('sort').selectedIndex=0;render()};render()
+</script></html>
