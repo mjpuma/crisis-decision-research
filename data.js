@@ -1714,5 +1714,18 @@ const records=[
   "url": "https://www.pref.fukushima.lg.jp/uploaded/attachment/40794.pdf#page=13",
   "doi": "",
   "description": "Guide label"
+ },
+ {
+  "id": "C136",
+  "topic": "Nuclear evacuation",
+  "type": "Data & records",
+  "title": "MLIT • Fukushima FY2010 road traffic census",
+  "year": "2010",
+  "authors": "MLIT Japan",
+  "venue": "",
+  "subject": "Pre-earthquake road sections, junctions and lengths in Fukushima Prefecture.",
+  "url": "https://www.mlit.go.jp/road/census/h22-1/data/xls/kasyo07.xls",
+  "doi": "",
+  "description": "Guide label"
  }
 ];
