@@ -1636,5 +1636,83 @@ const records=[
   "url": "https://www.jstage.jst.go.jp/article/aija/86/790/86_2654/_pdf#page=4",
   "doi": "",
   "description": "Guide label"
+ },
+ {
+  "id": "C130",
+  "topic": "Nuclear evacuation",
+  "type": "Data & records",
+  "title": "MLIT road damage • March 12 at 09:00, PDF p. 6",
+  "year": "2011",
+  "authors": "",
+  "venue": "",
+  "subject": "Hirono, kilometre post 231.7.",
+  "url": "https://www.thr.mlit.go.jp/bumon/kisya/saigai/images/33341_1.pdf#page=6",
+  "doi": "",
+  "description": "Guide label"
+ },
+ {
+  "id": "C131",
+  "topic": "Nuclear evacuation",
+  "type": "Data & records",
+  "title": "MLIT road damage • March 18 at 05:00, PDF p. 15",
+  "year": "2011",
+  "authors": "",
+  "venue": "",
+  "subject": "Police closed the nuclear plant section.",
+  "url": "https://infra-archive311.thr.mlit.go.jp/data/doc/kisya/mlit/30.pdf#page=15",
+  "doi": "",
+  "description": "Guide label"
+ },
+ {
+  "id": "C132",
+  "topic": "Nuclear evacuation",
+  "type": "Data & records",
+  "title": "NEXCO East • March 12 emergency traffic, report 20",
+  "year": "2011",
+  "authors": "",
+  "venue": "",
+  "subject": "Ordinary vehicles cannot travel on these sections at all.",
+  "url": "https://www.e-nexco.co.jp/amp/pressroom/kanto/2011/0312/00007796.html",
+  "doi": "",
+  "description": "Guide label"
+ },
+ {
+  "id": "C133",
+  "topic": "Nuclear evacuation",
+  "type": "Data & records",
+  "title": "NEXCO East • March 23, Tohoku report 24",
+  "year": "2011",
+  "authors": "",
+  "venue": "",
+  "subject": "Entry prohibited because of the nuclear evacuation area.",
+  "url": "https://www.e-nexco.co.jp/pressroom/tohoku/2011/0323/00008940.html",
+  "doi": "",
+  "description": "Guide label"
+ },
+ {
+  "id": "C134",
+  "topic": "Nuclear evacuation",
+  "type": "Data & records",
+  "title": "NEXCO East • completion of the Joban Expressway",
+  "year": "2014",
+  "authors": "",
+  "venue": "",
+  "subject": "The Joban Tomioka to Namie connection was scheduled for March 2015.",
+  "url": "https://www.e-nexco.co.jp/pressroom/head_office/2014/1225/00006647.html",
+  "doi": "",
+  "description": "Guide label"
+ },
+ {
+  "id": "C135",
+  "topic": "Nuclear evacuation",
+  "type": "Data & records",
+  "title": "Fukushima Prefecture • earthquake operations, PDF p. 13",
+  "year": "",
+  "authors": "",
+  "venue": "",
+  "subject": "One location on National Route 288 was closed.",
+  "url": "https://www.pref.fukushima.lg.jp/uploaded/attachment/40794.pdf#page=13",
+  "doi": "",
+  "description": "Guide label"
  }
 ];
