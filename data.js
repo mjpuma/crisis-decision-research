@@ -1727,5 +1727,31 @@ const records=[
   "url": "https://www.mlit.go.jp/road/census/h22-1/data/xls/kasyo07.xls",
   "doi": "",
   "description": "Guide label"
+ },
+ {
+  "id": "C137",
+  "topic": "Nuclear evacuation",
+  "type": "Data & records",
+  "title": "Tomioka • resident intentions survey FY2023",
+  "year": "2023",
+  "authors": "Reconstruction Agency Japan",
+  "venue": "",
+  "subject": "Reported constraints on returning after displacement.",
+  "url": "https://www.reconstruction.go.jp/files/user/topics/main-cat1/sub-cat1-4/ikoucyousa/231201_ikouchousa_tomioka.pdf#page=12",
+  "doi": "",
+  "description": "Guide label"
+ },
+ {
+  "id": "C138",
+  "topic": "Nuclear evacuation",
+  "type": "Data & records",
+  "title": "Namie • resident intentions survey FY2024",
+  "year": "2024",
+  "authors": "Reconstruction Agency Japan",
+  "venue": "",
+  "subject": "Reported constraints on returning after displacement.",
+  "url": "https://www.reconstruction.go.jp/files/user/topics/main-cat1/sub-cat1-4/ikoucyousa/r6_houkokusyo_namie.pdf#page=23",
+  "doi": "",
+  "description": "Guide label"
  }
 ];
